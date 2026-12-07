@@ -28,6 +28,7 @@ I also serve as a reviewer for **ICLR**.
 # 📝 Publications
 
 *<sup>*</sup> Equal contribution.*
+*<sup>†</sup> Corresponding author.*
 
 {% for paper in site.data.publications %}
 <p>
